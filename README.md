@@ -6,7 +6,8 @@
   <b>ICLR 2027</b> &nbsp;·&nbsp;
   📄 Paper  &nbsp;·&nbsp;
  <!-- <a href="https://openreview.net/forum?id=Vya5rcQHsQ">💬 OpenReview</a> &nbsp;·&nbsp;-->
-  💻 Code  
+  💻 Code &nbsp;·&nbsp;
+  <a href="https://github.com/UeharaSetsuYu/Multi-view-Datasets">🗂️ Datasets</a>
 </p>
 <p align="center">
   If ReCAP helps your research, please consider giving this repository a star ⭐ and citing the paper!
@@ -38,7 +39,9 @@ Across six benchmark datasets, ReCAP achieves strong clustering performance when
 
 ### 🗂️ Dataset
 
-The experiments use the following six benchmark subsets.
+We evaluate ReCAP on six widely used multi-view benchmark datasets. For dataset descriptions and download links, please refer to our [Multi-view-Datasets](https://github.com/UeharaSetsuYu/Multi-view-Datasets) repository.
+
+If you find this dataset collection helpful, a ⭐ would be greatly appreciated!
 
 | Dataset | Samples | Classes | Views | Feature dimensions |
 | :--- | ---: | ---: | ---: | :--- |
