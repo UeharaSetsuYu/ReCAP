@@ -20,11 +20,11 @@
 
 ## <img src="icon/icon_new_2.png" width="28" alt="" align="absmiddle"> Introduction
 
-### Motivation
+### <img src="icon/icon_new_3.png" width="23" alt="" align="absmiddle"> Motivation
 
 A bird image and its text description can each reveal the species, but either view may be missing or noisy. When these gaps change which samples appear similar, the cluster centers learned in each view can drift. Several image prototypes may then match the same text prototype. How can we tell whether a match works in both directions?
 
-### <img src="icon/icon_new_3.png" width="23" alt="" align="absmiddle"> Method
+### <img src="icon/icon_new_4.png" width="23" alt="" align="absmiddle"> Method
 
 **ReCAP** (**Re**ciprocal **C**yclic c**A**libration of cross-view **P**rototypes) learns a shared clustering from the available observations without filling in missing views. It tests a match by asking how likely a round trip through the other view is to return to the starting prototype.
  <b>Prototype in A</b> → Samples in B → <b>Prototype in B</b> → Samples in A → <b>Prototype in A</b>
@@ -33,17 +33,17 @@ A bird image and its text description can each reveal the species, but either vi
 2. **Prototype Aggregation (PAM)** uses contrastive learning on a mutual nearest-neighbor graph to preserve local neighborhoods and stabilize cluster prototypes.
 3. **Prototype Cyclic Calibration (PCC)** rewards returns to the starting prototype in both directions. A visitation regularizer discourages the model from routing most of the returning probability to just a few prototypes.
 
-### <img src="icon/icon_new_4.png" width="23" alt="" align="absmiddle"> Results
+### <img src="icon/icon_new_5.png" width="23" alt="" align="absmiddle"> Results
 
 Across six benchmark datasets, ReCAP achieves strong clustering performance when views are missing, features are noisy, or both conditions occur together.
 
-### <img src="icon/icon_new_5.png" width="23" alt="" align="absmiddle"> Dataset
+### <img src="icon/icon_new_6.png" width="23" alt="" align="absmiddle"> Dataset
 
 We evaluate ReCAP on six widely used multi-view benchmark datasets (DHA, Hdigit, CUB, Caltech5V, NUS-WIDE, Reuters). For dataset descriptions and download links, please refer to our [Multi-view-Datasets](https://github.com/UeharaSetsuYu/Multi-view-Datasets) repository.
 
 If you find this dataset collection helpful, a ⭐ would be greatly appreciated!
 
 
-## <img src="icon/icon_new_6.png" width="28" alt="" align="absmiddle"> Training
+## <img src="icon/icon_new_7.png" width="28" alt="" align="absmiddle"> Training
 
 🚧 We are organizing the code and will release it with training instructions after the paper is published.
