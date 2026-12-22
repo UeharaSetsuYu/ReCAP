@@ -39,18 +39,10 @@ Across six benchmark datasets, ReCAP achieves strong clustering performance when
 
 ### 🗂️ Dataset
 
-We evaluate ReCAP on six widely used multi-view benchmark datasets. For dataset descriptions and download links, please refer to our [Multi-view-Datasets](https://github.com/UeharaSetsuYu/Multi-view-Datasets) repository.
+We evaluate ReCAP on six widely used multi-view benchmark datasets (DHA, Hdigit, CUB, Caltech5V, NUS-WIDE, Reuters). For dataset descriptions and download links, please refer to our [Multi-view-Datasets](https://github.com/UeharaSetsuYu/Multi-view-Datasets) repository.
 
 If you find this dataset collection helpful, a ⭐ would be greatly appreciated!
 
-| Dataset | Samples | Classes | Views | Feature dimensions |
-| :--- | ---: | ---: | ---: | :--- |
-| DHA | 483 | 23 | 2 | 110, 6144 |
-| CUB | 600 | 10 | 2 | 1024, 300 |
-| Hdigit | 10,000 | 10 | 2 | 784, 256 |
-| Caltech5V | 1,400 | 7 | 5 | 40, 254, 1984, 512, 928 |
-| Reuters | 1,200 | 6 | 5 | 2000 × 5 |
-| NUS-WIDE | 2,000 | 31 | 5 | 65, 226, 145, 74, 129 |
 
 ## ⚙️ Training
 
