@@ -4,7 +4,7 @@
 </p>
 <p align="center">
   <b>ICLR 2027</b> &nbsp;·&nbsp;
-  📄 Paper  &nbsp;·&nbsp;
+  <a href="https://arxiv.org/abs/2612.32852">📄 Paper</a> &nbsp;·&nbsp;
  <!-- <a href="https://openreview.net/forum?id=Vya5rcQHsQ">💬 OpenReview</a> &nbsp;·&nbsp;-->
   💻 Code &nbsp;·&nbsp;
   <a href="https://github.com/UeharaSetsuYu/Multi-view-Datasets">🗂️ Datasets</a>
